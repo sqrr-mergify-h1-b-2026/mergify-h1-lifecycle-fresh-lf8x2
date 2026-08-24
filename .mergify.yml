@@ -1,0 +1,6 @@
+queue_rules:
+  - name: h1-lifecycle-revoke-lf8x2
+    queue_conditions: []
+    merge_conditions: []
+    merge_method: squash
+    batch_size: 1
